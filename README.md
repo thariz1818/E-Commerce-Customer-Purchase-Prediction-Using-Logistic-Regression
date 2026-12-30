@@ -1,6 +1,6 @@
 # E-Commerce Customer Purchase Prediction Using Logistic Regression
 
-Sapphire IQ AI/ML Internship — **Project 4** | Kishore V R
+Sapphire IQ AI/ML Internship — **Project 4** | Thariz Hamza
 
 Predicts whether a ShopSmart customer will purchase during a website session
 (**1 = Purchase, 0 = No Purchase**) from demographics, browsing activity, cart
