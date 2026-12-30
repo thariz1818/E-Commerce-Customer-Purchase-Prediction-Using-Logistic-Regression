@@ -1,0 +1,277 @@
+{
+  "rows": 10000,
+  "columns": 19,
+  "purchase_rate": 0.648,
+  "missing_by_column": {
+    "Customer_Rating": 325,
+    "Cart_Value_INR": 325,
+    "Traffic_Source": 240,
+    "Age": 238,
+    "Session_Duration_Min": 224,
+    "Payment_Method": 213,
+    "Discount_Percent": 211,
+    "Membership_Type": 209,
+    "Gender": 204,
+    "Days_Since_Last_Visit": 180,
+    "Device_Type": 145
+  },
+  "duplicate_rows": 0,
+  "numeric_features": [
+    "Age",
+    "Session_Duration_Min",
+    "Pages_Viewed",
+    "Products_Viewed",
+    "Cart_Items",
+    "Cart_Value_INR",
+    "Discount_Percent",
+    "Previous_Orders",
+    "Days_Since_Last_Visit",
+    "Email_Open_Rate",
+    "Customer_Rating",
+    "Returns_Last_Year"
+  ],
+  "categorical_features": [
+    "Gender",
+    "Device_Type",
+    "Traffic_Source",
+    "Membership_Type",
+    "Payment_Method"
+  ],
+  "metrics": {
+    "selected_model": "logistic_plain",
+    "test_size": 2000,
+    "accuracy": 0.7035,
+    "precision": 0.7260450160771704,
+    "recall": 0.871141975308642,
+    "f1": 0.7920028060329709,
+    "roc_auc": 0.7400064008136924,
+    "confusion_matrix": [
+      [
+        278,
+        426
+      ],
+      [
+        167,
+        1129
+      ]
+    ],
+    "classification_report": {
+      "0": {
+        "precision": 0.6247191011235955,
+        "recall": 0.39488636363636365,
+        "f1-score": 0.48389904264577893,
+        "support": 704.0
+      },
+      "1": {
+        "precision": 0.7260450160771704,
+        "recall": 0.871141975308642,
+        "f1-score": 0.7920028060329709,
+        "support": 1296.0
+      },
+      "accuracy": 0.7035,
+      "macro avg": {
+        "precision": 0.6753820586003829,
+        "recall": 0.6330141694725029,
+        "f1-score": 0.637950924339375,
+        "support": 2000.0
+      },
+      "weighted avg": {
+        "precision": 0.690378294013512,
+        "recall": 0.7035,
+        "f1-score": 0.6835502813206793,
+        "support": 2000.0
+      }
+    },
+    "youden_threshold": 0.6313470123385914,
+    "at_youden_threshold": {
+      "accuracy": 0.683,
+      "precision": 0.7918871252204586,
+      "recall": 0.6929012345679012,
+      "f1": 0.7390946502057614
+    }
+  },
+  "top_positive_drivers": [
+    {
+      "feature": "Cart_Items",
+      "coefficient": 0.5768798570588446,
+      "odds_ratio": 1.780474420315615
+    },
+    {
+      "feature": "Cart_Value_INR",
+      "coefficient": 0.41048604651720494,
+      "odds_ratio": 1.5075503466644438
+    },
+    {
+      "feature": "Membership_Type_Premium",
+      "coefficient": 0.39096879327914835,
+      "odds_ratio": 1.4784123762909263
+    },
+    {
+      "feature": "Traffic_Source_Email",
+      "coefficient": 0.3210870748152387,
+      "odds_ratio": 1.3786256192385982
+    },
+    {
+      "feature": "Session_Duration_Min",
+      "coefficient": 0.2733386390973736,
+      "odds_ratio": 1.3143452581628905
+    },
+    {
+      "feature": "Pages_Viewed",
+      "coefficient": 0.26179019407400117,
+      "odds_ratio": 1.2992539226594089
+    },
+    {
+      "feature": "Products_Viewed",
+      "coefficient": 0.25641574371946246,
+      "odds_ratio": 1.2922898776740208
+    },
+    {
+      "feature": "Previous_Orders",
+      "coefficient": 0.21632793392160626,
+      "odds_ratio": 1.2415094453127102
+    }
+  ],
+  "top_negative_drivers": [
+    {
+      "feature": "Days_Since_Last_Visit",
+      "coefficient": -0.21416231974121222,
+      "odds_ratio": 0.8072173470770669
+    },
+    {
+      "feature": "Membership_Type_New",
+      "coefficient": -0.14967339216818876,
+      "odds_ratio": 0.8609891363030704
+    },
+    {
+      "feature": "Returns_Last_Year",
+      "coefficient": -0.11494542503790167,
+      "odds_ratio": 0.8914147915078092
+    },
+    {
+      "feature": "Traffic_Source_Social Media",
+      "coefficient": -0.02908237300269779,
+      "odds_ratio": 0.9713364492711478
+    },
+    {
+      "feature": "Traffic_Source_Referral",
+      "coefficient": -0.009730119696279344,
+      "odds_ratio": 0.9903170647575698
+    },
+    {
+      "feature": "Device_Type_Mobile",
+      "coefficient": -0.009334555534044029,
+      "odds_ratio": 0.9907088761858086
+    },
+    {
+      "feature": "Traffic_Source_Organic",
+      "coefficient": -0.008559194512387446,
+      "odds_ratio": 0.9914773311087107
+    },
+    {
+      "feature": "Age",
+      "coefficient": -0.0043011963238626045,
+      "odds_ratio": 0.9957080405730645
+    }
+  ],
+  "best_segments": [
+    {
+      "segment": "Membership_Type",
+      "segment_value": "Premium",
+      "customers": 1446,
+      "purchase_rate": 0.7213001383125864
+    },
+    {
+      "segment": "Traffic_Source",
+      "segment_value": "Email",
+      "customers": 1443,
+      "purchase_rate": 0.7006237006237006
+    },
+    {
+      "segment": "Device_Type",
+      "segment_value": "Tablet",
+      "customers": 776,
+      "purchase_rate": 0.6713917525773195
+    },
+    {
+      "segment": "Device_Type",
+      "segment_value": "Desktop",
+      "customers": 3023,
+      "purchase_rate": 0.6665564009262323
+    },
+    {
+      "segment": "Membership_Type",
+      "segment_value": "Regular",
+      "customers": 4226,
+      "purchase_rate": 0.660672030288689
+    },
+    {
+      "segment": "Payment_Method",
+      "segment_value": "UPI",
+      "customers": 2900,
+      "purchase_rate": 0.6565517241379311
+    },
+    {
+      "segment": "Traffic_Source",
+      "segment_value": "Paid Ads",
+      "customers": 2414,
+      "purchase_rate": 0.6512013256006628
+    },
+    {
+      "segment": "Payment_Method",
+      "segment_value": "Credit Card",
+      "customers": 2433,
+      "purchase_rate": 0.6498150431565968
+    }
+  ],
+  "worst_segments": [
+    {
+      "segment": "Membership_Type",
+      "segment_value": "New",
+      "customers": 4119,
+      "purchase_rate": 0.6098567613498422
+    },
+    {
+      "segment": "Traffic_Source",
+      "segment_value": "Referral",
+      "customers": 997,
+      "purchase_rate": 0.629889669007021
+    },
+    {
+      "segment": "Gender",
+      "segment_value": "Other",
+      "customers": 285,
+      "purchase_rate": 0.631578947368421
+    },
+    {
+      "segment": "Traffic_Source",
+      "segment_value": "Organic",
+      "customers": 2952,
+      "purchase_rate": 0.6348238482384824
+    },
+    {
+      "segment": "Traffic_Source",
+      "segment_value": "Social Media",
+      "customers": 1954,
+      "purchase_rate": 0.6351074718526101
+    },
+    {
+      "segment": "Device_Type",
+      "segment_value": "Mobile",
+      "customers": 6056,
+      "purchase_rate": 0.6355680317040951
+    },
+    {
+      "segment": "Payment_Method",
+      "segment_value": "Debit Card",
+      "customers": 1991,
+      "purchase_rate": 0.6413862380713209
+    },
+    {
+      "segment": "Payment_Method",
+      "segment_value": "Wallet",
+      "customers": 1476,
+      "purchase_rate": 0.6429539295392954
+    }
+  ]
+}
